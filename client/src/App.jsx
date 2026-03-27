@@ -1,8 +1,11 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import Login from './components/Login'
-import Dashboard from './components/Dashboard'
+import Dashboard from './components/DashboardAdmin'
 import ProtectedRoute from './components/ProtectedRoute'
+import DashboardVend from './components/DashboardVend'
+import DashboardDep from './components/DahboardDep'
+import NotFound from './components/notFound'
 
 function App() {
   return (
@@ -10,14 +13,25 @@ function App() {
       <main>
         <Routes>
           <Route path='/login' element={<Login />}></Route>
-          
+
           {/* Ruta Protegida: Solo para Admin (idTipo = 1) */}
           <Route path='/dashboard' element={
             <ProtectedRoute allowedRoles={[1]}>
               <Dashboard />
             </ProtectedRoute>
           }></Route>
+          <Route path='/dashboard-vend' element={
+            <ProtectedRoute allowedRoles={[2]}>
+              <DashboardVend />
+            </ProtectedRoute>
+          }></Route>
+          <Route path='/dashboard-dep' element={
+            <ProtectedRoute allowedRoles={[3]}>
+              <DashboardDep />
+            </ProtectedRoute>
+          }></Route>
           
+          <Route path='*' element={<NotFound />} />
         </Routes>
       </main>
     </BrowserRouter>

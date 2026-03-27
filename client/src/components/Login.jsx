@@ -18,7 +18,13 @@ function Login() {
             const result = await login(email, password);
 
             if (result.token) {
-                navigate("/dashboard"); // Asegurar que tenga la barra inicial
+                if (result.user.idTipo === 1) {
+                    navigate("/dashboard");
+                } else if (result.user.idTipo === 2) {
+                    navigate("/dashboard-vend");
+                } else if (result.user.idTipo === 3) {
+                    navigate("/dashboard-dep");
+                }
             } else {
                 setError(result.message || "Error desconocido");
             }
@@ -38,7 +44,7 @@ function Login() {
                 </div>
 
                 {error && (
-                    <div style={{ color: '#d32f2f', backgroundColor: '#ffebee', padding: '10px', borderRadius: '8px', marginBottom: '15px', textAlign: 'center', fontSize: '0.9rem', fontWeight: '500' }}>
+                    <div style={{ color: '#d32f2f', backgroundColor: '#ffebee', padding: '10px', borderRadius: '8px', marginBottom: '15px', textAlign: 'center', fontSize: '1.2rem', fontWeight: '500' }}>
                         {error}
                     </div>
                 )}
