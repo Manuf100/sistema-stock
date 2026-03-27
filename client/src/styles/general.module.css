@@ -1,0 +1,171 @@
+:global(:root) {
+    /* Colores Principales */
+    --primary: #0A3D4D;
+    /* Teal Oscuro */
+    --primary-hover: #072a36;
+    --surface: #FFFFFF;
+
+    /* Fondos y bordes */
+    --bg-input: #F4F6F8;
+    --border-color: #E2E8F0;
+    --border-color-inputs: #3d3d3dc8;
+
+    /* Textos */
+    --text-main: #1A202C;
+    --text-muted: #718096;
+
+    /* Tipografía base (asegúrate de agregar Poppins en tu index.html/index.css) */
+    --font-family: 'Poppins', sans-serif;
+
+    /* Radios (Border Radius) */
+    --radius-sm: 8px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+}
+
+
+
+.containerBase {
+    font-family: var(--font-family);
+    color: var(--text-main);
+    box-sizing: border-box;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 2rem;
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--surface);
+}
+
+.textSmall {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+
+
+.btnPrimary {
+    background-color: var(--primary);
+    color: var(--surface);
+    border: none;
+    border-radius: var(--radius-sm);
+    padding: 16px 24px;
+    font-size: 1.15rem;
+    font-weight: 500;
+    font-family: var(--font-family);
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    width: 100%;
+}
+
+.btnPrimary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btnSecondary {
+    background-color: var(--surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    font-family: var(--font-family);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.btnSecondary:hover {
+    background-color: var(--bg-input);
+}
+
+
+
+
+.formGroup {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #333;
+    /* Más visible */
+    margin-bottom: 8px;
+}
+
+.input {
+    background-color: var(--bg-input);
+    border: 2px solid #a0aec0;
+    /* Borde más grueso y visible gris oscuro */
+    border-radius: var(--radius-sm);
+    padding: 16px 16px;
+    font-size: 1.3rem;
+    font-family: var(--font-family);
+    color: var(--text-main);
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.input::placeholder {
+    color: var(--text-muted);
+}
+
+.input:focus {
+    border-color: var(--primary);
+    /* Resalta con el color principal */
+    background-color: var(--surface);
+    box-shadow: 0 0 0 4px rgba(10, 61, 77, 0.15);
+}
+
+.checkboxContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.875rem;
+    color: var(--text-main);
+}
+
+/* Contenedor relativo para el ojito de password */
+.inputWrapper {
+    position: relative;
+    width: 100%;
+}
+
+.inputWrapper .input {
+    width: 100%;
+    padding-right: 45px;
+}
+
+.inputIconRight {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+
+
+.card {
+    background-color: var(--surface);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    /* Efecto flotante "glass" o tarjeta */
+    padding: 24px;
+}

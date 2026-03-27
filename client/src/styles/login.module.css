@@ -1,0 +1,32 @@
+.pageContainer {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-input);
+    padding: 20px;
+}
+
+.loginCard {
+    background-color: var(--surface);
+    padding: 40px;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    /* Sombra suave para dar profundidad */
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+}
+
+.titleWrapper {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 0;
+}
