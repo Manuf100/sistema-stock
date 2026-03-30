@@ -28,7 +28,7 @@ export const login= async(req,res)=>{
             message: "Login exitoso",
             token: token,
             user:{
-                nombre: usuario.nombre,
+                nombre: usuario.nombre_apellido,
                 email: usuario.email,
                 idTipo: usuario.id_tipo
             }

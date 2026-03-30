@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 
 import Login from './components/Login'
 import Dashboard from './components/DashboardAdmin'
@@ -12,6 +12,7 @@ function App() {
     <BrowserRouter>
       <main>
         <Routes>
+          <Route path='/' element={<Navigate to="/login" replace />}></Route>
           <Route path='/login' element={<Login />}></Route>
 
           {/* Ruta Protegida: Solo para Admin (idTipo = 1) */}
@@ -30,7 +31,7 @@ function App() {
               <DashboardDep />
             </ProtectedRoute>
           }></Route>
-          
+
           <Route path='*' element={<NotFound />} />
         </Routes>
       </main>
