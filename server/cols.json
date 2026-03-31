@@ -1,0 +1,2 @@
+﻿Productos columns: ["id_producto","nombre","descripcion","precio","stock_actual","stock_minimo","ubicacion_deposito","id_categoria"]
+Categoria columns: ["id_categoria","nombre_categoria"]

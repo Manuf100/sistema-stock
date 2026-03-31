@@ -13,12 +13,16 @@ const dbConfig = {
     }
 };
 
+let appPool;
+
 export async function getConnection() {
     try {
-        const pool = await sql.connect(dbConfig);
-        return pool;
+        if (appPool) return appPool;
+        appPool = await sql.connect(dbConfig);
+        return appPool;
     } catch (error) {
         console.error("Error de conexión a SQL Server: ", error);
+        throw error;
     }
 }
 

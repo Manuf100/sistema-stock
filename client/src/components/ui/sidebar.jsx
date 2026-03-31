@@ -101,9 +101,9 @@ const AppSidebar = () => {
                                     Ventas
                                 </MenuItem>
                                 <MenuItem
-                                    active={location.pathname === '/consulta'}
+                                    active={location.pathname === '/consulta-producto-vendedor'}
                                     icon={<FaBarcode />}
-                                    component={<Link to="/consulta" />}>
+                                    component={<Link to="/consulta-producto-vendedor" />}>
                                     Consultas
                                 </MenuItem>
                             </>

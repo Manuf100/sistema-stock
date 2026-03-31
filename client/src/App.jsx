@@ -6,6 +6,7 @@ import ProtectedRoute from './components/ProtectedRoute'
 import DashboardVend from './components/DashboardVend'
 import DashboardDep from './components/DahboardDep'
 import NotFound from './components/notFound'
+import ConsultaVend from './components/ConsultaVend'
 
 function App() {
   return (
@@ -29,6 +30,11 @@ function App() {
           <Route path='/dashboard-dep' element={
             <ProtectedRoute allowedRoles={[3]}>
               <DashboardDep />
+            </ProtectedRoute>
+          }></Route>
+          <Route path='/consulta-producto-vendedor' element={
+            <ProtectedRoute allowedRoles={[2]}>
+              <ConsultaVend />
             </ProtectedRoute>
           }></Route>
 
